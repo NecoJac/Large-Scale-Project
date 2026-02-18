@@ -1,5 +1,5 @@
 def main():
-    print("Hello from large-scale-project!")
+    print("Hello")
 
 
 if __name__ == "__main__":
